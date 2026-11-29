@@ -1,0 +1,26 @@
+<div class="ph-popup-backdrop" (click)="onBackdropClick()">
+  <div
+    #popupContent
+    class="ph-popup-content"
+    role="dialog"
+    aria-modal="true"
+    [attr.aria-label]="title() || null"
+    [style.width]="popupWidth() ?? null"
+    [style.height]="popupHeight() ?? null"
+    (click)="$event.stopPropagation()"
+  >
+    @if (isToolbarVisible()) {
+      <div class="ph-popup-toolbar">
+        <button class="ph-close-popup-btn" type="button" (click)="hidePopup.emit()">
+          <mat-icon>close</mat-icon>
+        </button>
+      </div>
+    }
+    @if (title()) {
+      <div class="ph-popup-header">
+        {{ title() }}
+      </div>
+    }
+    <ng-content></ng-content>
+  </div>
+</div>

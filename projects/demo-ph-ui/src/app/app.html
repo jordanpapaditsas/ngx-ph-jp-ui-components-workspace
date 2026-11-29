@@ -1,0 +1,48 @@
+<div class="main-layout">
+  <ph-container>
+    <div class="button-container">
+      <ph-button type="button" [text]="'Show Spinner'" (btnClick)="onShowSpinner()"></ph-button>
+    </div>
+  </ph-container>
+  @if (showSpinner()) {
+    <ph-loading-spinner color="#2563eb" size="48px" duration="0.9s"></ph-loading-spinner>
+  }
+
+  <ph-container>
+    <div class="button-container">
+      <ph-button
+        [icon]="'close'"
+        type="button"
+        [text]="'Show Popup'"
+        (btnClick)="showPopup()"
+      ></ph-button>
+    </div>
+  </ph-container>
+
+  <ph-container>
+    <ph-text-box
+      [customCss]="['ph-textbox', 'test']"
+      [value]="name()"
+      placeholder="Enter name"
+      type="text"
+    ></ph-text-box>
+  </ph-container>
+
+  <div class="toolbar-container">
+    <ph-toolbar [title]="'Test Toolbar'" [toolbarItems]="toolbarItems()"></ph-toolbar>
+  </div>
+</div>
+
+@if (showPopupModal()) {
+  <ph-popup
+    title="Settings"
+    width="500px"
+    height="360px"
+    [hideOnOutsideClick]="true"
+    [isFullScreenMode]="false"
+    [isToolbarVisible]="true"
+    (hidePopup)="showPopupModal.set(false)"
+  >
+    <div class="center">HERE IS THE POPUP CONTENT</div>
+  </ph-popup>
+}

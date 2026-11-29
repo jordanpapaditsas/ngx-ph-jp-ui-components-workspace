@@ -1,0 +1,73 @@
+// components/ph-alert/ph-alert.component.scss
+.ph-dialog-container {
+  width: 100%;
+  background: var(--ph-dialog-bg, var(--ph-surface, #ffffff));
+  border-radius: var(--ph-dialog-radius, 0.5rem);
+  overflow: hidden;
+}
+
+.ph-dialog-inner {
+  min-height: 10rem;
+  padding: 1rem 1.25rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  align-items: center;
+  gap: 0.75rem;
+  border-top: var(--ph-dialog-border-top, 1.5rem) solid
+    var(--ph-dialog-border-top-color, var(--ph-passive, #64748b));
+}
+
+.ph-warning {
+  --ph-dialog-border-top-color: var(--ph-warning, #f59e0b);
+}
+
+.ph-danger {
+  --ph-dialog-border-top-color: var(--ph-danger, #ef4444);
+}
+
+.ph-passive {
+  --ph-dialog-border-top-color: var(--ph-passive, #64748b);
+}
+
+.ph-dialog-title {
+  margin: 0;
+  width: 100%;
+  text-align: center;
+  color: var(--ph-dialog-title-color, inherit);
+  font-size: var(--ph-dialog-title-size, var(--ph-fontSize-large, 1.25rem));
+}
+
+.ph-dialog-message {
+  width: 100%;
+  text-align: center;
+  color: var(--ph-dialog-message-color, inherit);
+  font-size: var(--ph-dialog-message-size, var(--ph-fontSize-medium, 1rem));
+}
+
+.ph-dialog-actions {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  padding: 0;
+  min-height: unset;
+}
+
+.ph-btn {
+  border: none;
+  padding: 0.5rem 0.75rem;
+  border-radius: var(--ph-dialog-radius, 0.5rem);
+  min-width: 4.5rem;
+  cursor: pointer;
+  transition: opacity 0.15s ease;
+
+  &:hover {
+    opacity: 0.8;
+  }
+}
+
+.ph-btn-confirm {
+  background: var(--ph-confirm-bg, var(--ph-success, #22c55e));
+  color: var(--ph-confirm-color, #ffffff);
+}

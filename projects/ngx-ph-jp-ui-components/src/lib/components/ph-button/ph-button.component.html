@@ -1,0 +1,11 @@
+<button
+  [type]="type()"
+  (click)="onClick($event)"
+  [class]="customCss().length ? customCss() : ['default-button-style']"
+  [disabled]="disabled()"
+>
+  {{ text() }}
+  @if (icon()) {
+    <mat-icon aria-hidden="true">{{ icon() }}</mat-icon>
+  }
+</button>

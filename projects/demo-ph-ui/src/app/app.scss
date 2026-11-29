@@ -1,0 +1,17 @@
+.main-layout {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  width: 100%;
+}
+
+.button-container {
+  width: 8rem;
+}
+
+.center {
+  display: flex;
+  justify-content: center;
+  align-content: center;
+  margin-top: 1rem;
+}

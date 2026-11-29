@@ -1,0 +1,39 @@
+{
+  "name": "ngx-ph-jp-ui-components-workspace",
+  "version": "1.0.0",
+  "author": "Jordan Papaditsas",
+  "scripts": {
+    "ng": "ng",
+    "start": "ng serve",
+    "build": "ng build demo-ph-ui",
+    "watch": "ng build --watch --configuration development",
+    "test": "ng test",
+    "build:lib": "ng build ngx-ph-jp-ui-components",
+    "publish-lib:patch": "npm --prefix projects/ngx-ph-jp-ui-components version patch --no-git-tag-version && npm run build:lib && npm publish ./dist/ngx-ph-jp-ui-components",
+    "publish-lib:minor": "npm --prefix projects/ngx-ph-jp-ui-components version minor --no-git-tag-version && npm run build:lib && npm publish ./dist/ngx-ph-jp-ui-components",
+    "publish-lib:major": "npm --prefix projects/ngx-ph-jp-ui-components version major --no-git-tag-version && npm run build:lib && npm publish ./dist/ngx-ph-jp-ui-components"
+  },
+  "private": true,
+  "packageManager": "npm@12.2.3",
+  "dependencies": {
+    "@angular/cdk": "^22.3.0",
+    "@angular/common": "^22.3.0",
+    "@angular/compiler": "^22.3.0",
+    "@angular/core": "^22.3.0",
+    "@angular/forms": "^22.3.0",
+    "@angular/material": "^22.3.0",
+    "@angular/platform-browser": "^22.3.0",
+    "@angular/router": "^22.3.0",
+    "rxjs": "~7.8.0",
+    "tslib": "^2.3.0"
+  },
+  "devDependencies": {
+    "@angular/build": "^22.3.0",
+    "@angular/cli": "^22.3.0",
+    "@angular/compiler-cli": "^22.3.0",
+    "jsdom": "^31.0.0",
+    "prettier": "^3.8.1",
+    "typescript": "~6.0.2",
+    "vitest": "^5.0.0"
+  }
+}

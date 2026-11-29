@@ -1,0 +1,15 @@
+<div
+  class="menu"
+  role="button"
+  tabindex="0"
+  [attr.aria-expanded]="isActive()"
+  aria-label="Toggle menu"
+  [class.active]="isActive()"
+  (click)="triggered()"
+  (keydown.enter)="triggered(); $event.preventDefault()"
+  (keydown.space)="triggered(); $event.preventDefault()"
+>
+  <div class="ph-container">
+    <div class="ph-inner"></div>
+  </div>
+</div>

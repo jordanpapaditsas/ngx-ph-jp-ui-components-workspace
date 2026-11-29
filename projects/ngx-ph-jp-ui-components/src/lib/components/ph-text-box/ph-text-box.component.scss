@@ -1,0 +1,10 @@
+.ph-textbox {
+  padding: 0.5rem;
+  border-radius: 0.5rem;
+  box-shadow: 2px 2px 8px var(--ph-deepShadow, hsla(0, 0%, 3%, 0.521));
+  border: none;
+
+  &:focus-within {
+    outline: 0.2rem solid var(--ph-mainColor, hsl(202, 66%, 38%));
+  }
+}

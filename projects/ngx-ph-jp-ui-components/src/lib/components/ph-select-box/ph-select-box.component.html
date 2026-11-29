@@ -1,0 +1,53 @@
+@if (searchEnabled()) {
+  <div class="ph-input-container">
+    <!-- With search enabled -->
+    <input
+      [ngClass]="customCss"
+      class="ph-select-box-input"
+      matInput
+      type="text"
+      [placeholder]="placeholder()"
+      [matAutocomplete]="auto"
+      [(ngModel)]="_value"
+      (ngModelChange)="onInputValueChange(_value)"
+      (click)="populateDataSource()"
+      [disabled]="disabled()"
+    />
+    @if (this.showClearButton()) {
+      <button
+        [disabled]="disabled()"
+        [class]="[!disabled() ? 'ph-cancel-btn' : 'ph-cancel-btn-disabled']"
+        mat-button
+        (click)="onClearButtonClick()"
+      >
+        <mat-icon>cancel</mat-icon>
+      </button>
+    } @else {
+      <mat-icon>arrow_drop_down</mat-icon>
+    }
+  </div>
+
+  <mat-autocomplete [displayWith]="displayFn.bind(this)" #auto="matAutocomplete">
+    @for (item of filteredDataSource(); track item.Id) {
+      <mat-option [value]="item[this.valueExpr()!]" (click)="onSelectionChanged(item)">
+        {{ item[this.displayExpr()!] }}
+      </mat-option>
+    }
+  </mat-autocomplete>
+}
+<!-- Without search enabled -->
+@else {
+  <div class="ph-mat-select-container" [ngClass]="customCss">
+    <mat-select [disabled]="disabled()" [value]="selectedValue[this.displayExpr()!]">
+      @for (item of filteredDataSource(); track item.Id) {
+        <mat-option
+          [disabled]="disabled()"
+          [value]="item[this.displayExpr()!]"
+          (click)="onSelectionChanged(item)"
+        >
+          {{ item[this.displayExpr()!] }}
+        </mat-option>
+      }
+    </mat-select>
+  </div>
+}

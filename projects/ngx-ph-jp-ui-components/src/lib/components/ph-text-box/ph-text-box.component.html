@@ -1,0 +1,15 @@
+<input
+  cdkTrapFocus
+  #input
+  [class]="customCss().length ? customCss() : ['ph-textbox']"
+  [value]="value()"
+  [type]="type()"
+  [placeholder]="placeholder()"
+  [readOnly]="readOnly()"
+  [disabled]="disabled() || isDisabledByForm()"
+  [attr.autocomplete]="autocomplete() || null"
+  [tabIndex]="tabIndex()"
+  (input)="handleInput($event)"
+  (blur)="handleBlur()"
+  (keyup.enter)="handleEnter($event)"
+/>
