@@ -1,10 +1,13 @@
 # ngx-ph-jp-ui-components
 
+[![npm version](https://shields.io)](https://www.npmjs.com/package/ngx-ph-jp-ui-components)
+[![License: MIT](https://shields.io)](https://opensource.org)
+
 Angular UI component library built for Angular 22+ (Signals included) and Angular Material.
 
 ## Installation
 
-Install the package from npm:
+Install the package from [npm](https://www.npmjs.com/package/ngx-ph-jp-ui-components):
 
 ```bash
 npm install ngx-ph-jp-ui-components
