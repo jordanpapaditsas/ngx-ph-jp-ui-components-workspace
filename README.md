@@ -1,7 +1,7 @@
 # ngx-ph-jp-ui-components
 
-[![npm version](https://shields.io)](https://www.npmjs.com/package/ngx-ph-jp-ui-components)
-[![License: MIT](https://shields.io)](https://opensource.org)
+[![npm version](https://img.shields.io/npm/v/ngx-ph-jp-ui-components)](https://www.npmjs.com/package/ngx-ph-jp-ui-components)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](https://opensource.org/licenses/MIT)
 
 Angular UI component library built for Angular 22+ (Signals included) and Angular Material.
 
